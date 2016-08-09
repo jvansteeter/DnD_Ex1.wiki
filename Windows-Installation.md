@@ -12,6 +12,7 @@ To run the server in a windows environment
 * Run "npm install" in project root directory
 * Initialize MongoDB with a batch file similar to
 `"C:\Program Files (x86)\MongoDB\Server\3.2\bin\mongod.exe" --storageEngine=mmapv1 --dbpath C:\data\db`
+#* C:\data\db must be created manually
 
 ## Run Server
 * run "npm start" in project root directory
