@@ -1,0 +1,18 @@
+To run the server in a windows environment
+
+## Prerequisites
+
+* Nodejs installed 
+* MongoDB installed
+
+
+## Setup
+
+* Clone the repository
+* Run "npm install" in project root directory
+* Initialize MongoDB with a batch file similar to
+`"C:\Program Files (x86)\MongoDB\Server\3.2\bin\mongod.exe" --storageEngine=mmapv1 --dbpath C:\data\db`
+
+## Run Server
+* run "npm start" in project root directory
+* Navigate to `http://localhost:3000`
