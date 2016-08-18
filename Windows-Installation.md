@@ -10,6 +10,8 @@ To run the server in a windows environment
 
 * Clone the repository
 * Run "npm install" in project root directory
+* Run "npm install -g bower"
+* Navigate to public, run "bower install"
 * Initialize MongoDB with a batch file similar to
 * `"C:\Program Files (x86)\MongoDB\Server\3.2\bin\mongod.exe" --storageEngine=mmapv1 --dbpath C:\data\db`
     * C:\data\db must be created manually
