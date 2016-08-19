@@ -17,5 +17,5 @@ To run the server in a windows environment
     * C:\data\db must be created manually
 
 ## Run Server
-* run "npm start" in project root directory
+* run "sudo npm start" in project root directory
 * Navigate to `http://localhost:3000`
