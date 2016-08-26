@@ -12,6 +12,9 @@
 # Sorted by Category
 ### Campaign Features
 * Searchable NPC databases
+* Ability to delete Campaigns
+
+
 
 ### Encounter Features
 * Contextual encounter sidebar menu
@@ -22,8 +25,12 @@
 * Ability to delete encounters
 * Ability to update map image
 
+
+
 ### Social/Profile Features
 * Ability to modify profile (i.e. usernames and passwords)
+
+
 
 ### Misc Features
 
