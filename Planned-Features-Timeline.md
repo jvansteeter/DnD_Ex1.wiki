@@ -7,7 +7,9 @@
 ## On Horizon
 * these are longer term development goals
 
-##Sorted by Catagory
+
+
+# Sorted by Category
 ### Campaign Features
 * Searchable NPC databases
 
