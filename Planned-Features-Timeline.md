@@ -5,10 +5,10 @@
 ## On Horizon
 
 
-# Campaign Features
+### Campaign Features
 * Searchable NPC databases
 
-# Encounter Features
+### Encounter Features
 * Contextual encounter sidebar menu
 * Player encounter highlight markers
 
