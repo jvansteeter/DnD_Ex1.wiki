@@ -1,12 +1,12 @@
 # Timeline
-## In Progress
+### In Progress
 * this will list things that we are currently working on
 * Encounter - Contextual Zoom
 
-## Upcoming
+### Upcoming
 * this will list things that we will developing next
 
-## On Horizon
+### On Horizon
 * these are longer term development goals
 
 
