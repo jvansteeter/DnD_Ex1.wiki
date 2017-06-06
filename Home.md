@@ -7,4 +7,5 @@
     * ~~add behavior switching to inputController~~
     * add/remove notes
     * note persistence/dissemination
+* Map    
     * add drag threshold
