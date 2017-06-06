@@ -1,4 +1,7 @@
 # Welcome to the DnD_Ex1 wiki!
 
-### Development Issues
-* switch from bower to 'yarn' or 'webpack'
+## Priority Task List
+### Clayton
+* Notations
+    * ~~add behavior switching to highlightRenderer~~
+    * add behavior switching to inputController
