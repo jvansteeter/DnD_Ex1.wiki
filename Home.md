@@ -13,3 +13,7 @@
     * ~~add drag threshold~~
     * Dead body persistence
         * helps to track end experience
+
+
+### General Feature Requests
+ * Resizeable / toggleable notations section on the encounter view
