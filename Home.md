@@ -2,10 +2,14 @@
 
 ## Priority Task List
 ### Clayton
+* General
+    * Adjustable divider between Player Status and Notation
 * Notations
     * ~~add behavior switching to highlightRenderer~~
     * ~~add behavior switching to inputController~~
-    * add/remove notes
-    * note persistence/dissemination
+    * ~~add/remove notes~~
+    * ~~note persistence/dissemination~~
 * Map    
-    * add drag threshold
+    * ~~add drag threshold~~
+    * Dead body persistence
+        * helps to track end experience
