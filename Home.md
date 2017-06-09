@@ -3,7 +3,7 @@
 ## Priority Task List
 ### Clayton
 * General
-    * Adjustable divider between Player Status and Notation
+    * ~~Adjustable divider between Player Status and Notation~~
 * Notations
     * ~~add behavior switching to highlightRenderer~~
     * ~~add behavior switching to inputController~~
@@ -16,4 +16,4 @@
 
 
 ### General Feature Requests
- * Resizeable / toggleable notations section on the encounter view
+ * ~~Resizeable / toggleable notations section on the encounter view~~
