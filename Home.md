@@ -17,3 +17,6 @@
 
 ### General Feature Requests
  * ~~Resizeable / toggleable notations section on the encounter view~~
+
+### Bugs
+ * Can't edit character
