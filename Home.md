@@ -9,14 +9,16 @@
     * ~~add behavior switching to inputController~~
     * ~~add/remove notes~~
     * ~~note persistence/dissemination~~
+    * Cone Notations
 * Map    
     * ~~add drag threshold~~
     * Dead body persistence
         * helps to track end experience
+    * Movement radii
 
 
 ### General Feature Requests
  * ~~Resizeable / toggleable notations section on the encounter view~~
 
 ### Bugs
- * Can't edit character
+ * ~~Can't edit character~~
