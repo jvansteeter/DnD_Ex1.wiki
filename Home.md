@@ -1,4 +1,8 @@
 # Welcome to the DnD_Ex1 wiki!
+## Up On Deck
+* Dead creature persistence
+* Movement radii
+* Notation Phase Two
 
 ## Priority Task List
 ### Clayton
@@ -10,15 +14,17 @@
     * ~~add/remove notes~~
     * ~~note persistence/dissemination~~
     * Cone Notations
+    * Square Notations
+    * Visibility toggle
+    * Player/Master notations
 * Map    
     * ~~add drag threshold~~
-    * Dead body persistence
-        * helps to track end experience
+    * Dead creature persistence
     * Movement radii
 
 
 ### General Feature Requests
- * ~~Resizeable / toggleable notations section on the encounter view~~
+ * ~~Resize-able / toggle-able notations section on the encounter view~~
 
 ### Bugs
  * ~~Can't edit character~~
