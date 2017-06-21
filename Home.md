@@ -2,7 +2,6 @@
 ## Up On Deck
 * Dead creature persistence
 * Movement radii
-* Notation Phase Two (Visibility Controls)
 
 ## Priority Task List
 ### Clayton
@@ -15,8 +14,8 @@
     * ~~note persistence/dissemination~~
     * Cone Notations
     * Square Notations
-    * Visibility toggle
-    * Notation Controls
+    * ~~Visibility toggle~~
+    * ~~Notation Controls~~
 * Map    
     * ~~add drag threshold~~
     * Dead creature persistence
