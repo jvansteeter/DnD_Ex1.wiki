@@ -24,6 +24,9 @@
 
 ### General Feature Requests
  * ~~Resize-able / toggle-able notations section on the encounter view~~
+ * Token bound notations
+ * Map Editor/Creator
+ * Multi Level Maps
 
 ### Bugs
  * ~~Can't edit character~~
