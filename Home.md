@@ -1,32 +1,34 @@
-# Welcome to the DnD_Ex1 wiki!
-## Up On Deck
-* Dead creature persistence
-* Movement radii
-
-## Priority Task List
+## Task List
 ### Clayton
-* General
-    * ~~Adjustable divider between Player Status and Notation~~
-* Notations
+
+
+### Unclaimed
+ * Map    
+    * Dead creature persistence
+    * Movement radii
+    * Multi Level Maps
+ * Notations
+    * Token bound notations
+ * Application Features
+    * Map Editor/Creator
+
+
+-------------------------------------------------------------------
+## Backlog
+ * Notations
+    * Cone Notations
+    * Square Notations
+--------------------------------------------------------------------
+## Completed (eventually this will be a release notes)
+ * Notations
     * ~~add behavior switching to highlightRenderer~~
     * ~~add behavior switching to inputController~~
     * ~~add/remove notes~~
     * ~~note persistence/dissemination~~
-    * Cone Notations
-    * Square Notations
     * ~~Visibility toggle~~
     * ~~Notation Controls~~
-* Map    
+    * ~~Resize-able / toggle-able notations section on the encounter view~~
+ * Map    
     * ~~add drag threshold~~
-    * Dead creature persistence
-    * Movement radii
-
-
-### General Feature Requests
- * ~~Resize-able / toggle-able notations section on the encounter view~~
- * Token bound notations
- * Map Editor/Creator
- * Multi Level Maps
-
-### Bugs
- * ~~Can't edit character~~
+ * Bugs
+    * ~~Can't edit character~~
