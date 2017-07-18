@@ -11,6 +11,7 @@
     * Token bound notations
  * Application Features
     * Map Editor/Creator
+    * NPC Database
 
 
 -------------------------------------------------------------------
